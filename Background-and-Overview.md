@@ -1,0 +1,1 @@
+Planning and hosting events can be a struggle- so the purpose of Plan It is to streamline the process for hosts and attendees. 
