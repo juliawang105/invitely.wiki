@@ -7,21 +7,20 @@
 #### Day 2
 * Wrap up Events Create - Danna
 * Events Show - Julia
-* Begin Posts CRUD Fion/Isom
+* Begin Posts - Fion/Isom
 * Discuss tomorrow’s plan - All
 
 #### Day 3
 * Events Show Continue - Julia
-* Research websocket for live chat - Danna
-* Begin budgeting - Fion
-* Continue POST CRUD - Isom
+* Automated emails- Isom
+* Continue POST -Fion
 * Discuss tomorrow’s plan - All
 
 #### Day 4
-* Continue budgeting - Fion
-* Work on live chat - Danna
-* Depending on time- look into Yelp API for suggestions - Isom
-* To do list -Julia 
+* Reservations - Fion
+* Splash page and reservations backend - Danna
+* Continue emails - Isom
+* Google Map Api-Julia 
 * Discuss tomorrow’s plan -All 
 
 #### Day 5
