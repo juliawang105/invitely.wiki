@@ -2,15 +2,24 @@
   * Signup 
   * Login to account
   * Login to specific event 
+
 * Events/Create/Show
-  * Guest numbers/restrictions
-  * Guest List
   * Google Maps API
-  * What to Bring Section- potlucking or presents 
-* CRUD Posts
-* Live Chat
-* Budgeting 
+  * Send automated email invites 
+  * Edit restricted to host 
+
+* Reservations
+  * Guest reservation updates 
+  * Display guest list 
+  * Restricted per invited guest 
+  * Ability to update via event show page
+ 
+* Posts
+  * Invited guests can create posts 
+  * Specific to event page
+
 * Bonus MVPs
-  * Private Messaging 
+  * Live Chat
+  * Budgeting 
   * Suggestions for Caterers/Cleaning Services 
-  * Bookings for caterers/florists etc. 
+ 
