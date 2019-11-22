@@ -12,6 +12,7 @@
 
 #### Day 3
 * Events Show Continue - Julia
+* Reservations backend - Danna
 * Automated emails- Isom
 * Continue POST -Fion
 * Discuss tomorrow’s plan - All
@@ -20,7 +21,7 @@
 * Reservations - Fion
 * Splash page and reservations backend - Danna
 * Continue emails - Isom
-* Google Map Api-Julia 
+* Google Map Api- Julia/Isom
 * Discuss tomorrow’s plan -All 
 
 #### Day 5
